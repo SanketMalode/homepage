@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 34 780 132" role="img" aria-label="Global Financial Impact powered by Tevah Technologies">
+  <!-- Left: GFI mark -->
+  <g fill="none" stroke="#0f172a" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter">
+    <!-- G -->
+    <path d="M88 64 H44 V136 H88 V102 H68" />
+    <!-- F -->
+    <path d="M110 136 V64 H154 M110 100 H144" />
+  </g>
+  <!-- I -->
+  <rect x="169" y="59" width="10" height="82" fill="#0f172a" />
+
+  <!-- Left: GLOBAL FINANCIAL IMPACT -->
+  <text x="198" y="96" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="6" fill="#0f172a">GLOBAL</text>
+  <text x="200" y="132" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20.5" font-weight="600" letter-spacing="1.6" fill="#1e293b">FINANCIAL IMPACT</text>
+
+  <!-- Center divider -->
+  <rect x="468" y="42" width="4" height="116" rx="2" fill="#0f172a" />
+
+  <!-- Right: Powered by TEVAH TECHNOLOGIES -->
+  <text x="630" y="58" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#334155">Powered by</text>
+  <text x="630" y="114" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="52" font-weight="900" letter-spacing="3" fill="#0f172a">TEVAH</text>
+  <text x="630" y="144" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="2.4" fill="#1e293b">TECHNOLOGIES</text>
+</svg>
